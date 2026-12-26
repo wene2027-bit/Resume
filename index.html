@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rashmi Sirohi | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1035;--violet:#5b2bbd;--sun:#ffd23f;--teal:#12b5a5;--paper:#fff;--bg:#f1ecff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,Arial,sans-serif;color:var(--ink);background:var(--bg) radial-gradient(#5b2bbd22 2px,transparent 2px);background-size:16px 16px;line-height:1.6}
+h1,h2,h3,nav a,.btn{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:1.5px}
+nav{position:sticky;top:0;z-index:2;background:var(--ink);display:flex;justify-content:center;flex-wrap:wrap;gap:24px;padding:10px}
+nav a{color:var(--sun);text-decoration:none;font-size:1.25rem}
+nav a:hover{color:#fff}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+header{background:var(--violet) repeating-conic-gradient(from 0deg at 75% 50%,#ffffff14 0 6deg,transparent 6deg 14deg);color:#fff;border-bottom:6px solid var(--ink)}
+.wrap{max-width:960px;margin:auto;padding:56px 20px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
+h1{font-size:clamp(3.4rem,11vw,6.5rem);line-height:1;color:var(--sun);text-shadow:5px 5px 0 var(--ink)}
+.bubble{background:#fff;color:var(--ink);border:4px solid var(--ink);border-radius:24px;padding:14px 20px;margin:20px 0 28px;font-weight:700;max-width:460px}
+.btn{display:inline-block;background:var(--sun);color:var(--ink);border:4px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:8px 24px;font-size:1.4rem;text-decoration:none;transition:.15s}
+.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.burst{width:min(280px,100%);aspect-ratio:1;margin:auto;background:var(--sun);display:grid;place-items:center;font:clamp(4rem,12vw,7rem) Bangers,Impact,sans-serif;color:var(--violet);text-shadow:4px 4px 0 var(--ink);clip-path:polygon(50% 0,61% 20%,85% 15%,80% 39%,100% 50%,80% 61%,85% 85%,61% 80%,50% 100%,39% 80%,15% 85%,20% 61%,0 50%,20% 39%,15% 15%,39% 20%)}
+h2{font-size:2.6rem;margin-bottom:20px}
+.panel{background:var(--paper);border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid h3{font-size:1.9rem;color:var(--violet)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.two h3{font-size:1.8rem}
+.teal{background:var(--teal)}
+.yellow{background:var(--sun)}
+footer{background:var(--ink);color:#fff;text-align:center}
+footer h2{color:var(--sun)}
+footer p{margin-bottom:24px}
+footer .btn{margin:6px;border-color:#fff}
+@media(max-width:700px){.hero,.grid,.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <div class="wrap hero">
+    <div>
+      <h1>Rashmi Sirohi</h1>
+      <p class="bubble">Positive, hardworking and ready to team up. My superpower is good communication!</p>
+      <a class="btn" href="#contact">Contact me</a>
+    </div>
+    <div class="burst" aria-hidden="true">RS</div>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="wrap">
+    <div class="panel">
+      <h2>My mission</h2>
+      <p>I am looking to work with an organization where I can put my abilities and skills to their best use, achieving both organizational and personal goals.</p>
+    </div>
+  </section>
+
+  <section id="education" class="wrap">
+    <h2>Origin story: education</h2>
+    <div class="grid">
+      <article class="panel"><h3>1993</h3><p><strong>Class 10th</strong><br>U.P. Board</p></article>
+      <article class="panel"><h3>1995</h3><p><strong>Class 12th</strong><br>U.P. Board</p></article>
+      <article class="panel"><h3>1998</h3><p><strong>Bachelor of Arts</strong><br>Dr. Bhimrao Ambedkar University, Agra</p></article>
+    </div>
+  </section>
+
+  <section id="skills" class="wrap">
+    <h2>Powers and experience</h2>
+    <div class="two">
+      <div class="panel yellow"><h3>Work experience</h3><p>2 years of experience in profiling.</p></div>
+      <div class="panel teal"><h3>Training</h3><p>Capital Computer Diploma.</p></div>
+      <div class="panel"><h3>Strengths</h3><p>Positive attitude<br>Teamwork and hard work</p></div>
+      <div class="panel"><h3>People skills</h3><p>Friendly nature<br>Good communication</p></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Send the signal!</h2>
+    <p>Aurangabad, Bulandshahr, Uttar Pradesh, India</p>
+    <a class="btn" href="tel:+919720712221">Call +91 97207 12221</a>
+    <a class="btn" href="https://wa.me/919720712221">Message on WhatsApp</a>
+  </div>
+</footer>
+</body>
+</html>
